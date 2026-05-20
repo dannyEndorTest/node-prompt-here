@@ -1,0 +1,8 @@
+# Local build artifacts; demo repo intentionally minimal.
+/node_modules/
+/dist/
+/bin/
+/data/
+/.idea/
+/.vscode/
+.DS_Store

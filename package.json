@@ -1,0 +1,11 @@
+{
+  "name": "demo-node-prompt-here",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "node-prompt-here": "1.0.1"
+  }
+}
